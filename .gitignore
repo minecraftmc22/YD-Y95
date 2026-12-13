@@ -1,0 +1,17 @@
+# 本地/临时文件
+backup/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 官方软件目录与二进制，绝不提交
+vendor/
+OemDrv.exe
+*.dll
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

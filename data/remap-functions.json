@@ -1,0 +1,1115 @@
+{
+  "source": "官方 [FN1] 段与实测归纳的 4 字节记录编码",
+  "functions": [
+    {
+      "value": "off",
+      "label": "禁用（不发送任何按键）",
+      "bytes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "value": "key:28",
+      "label": "键盘 · Enter 回车",
+      "bytes": [
+        0,
+        0,
+        0,
+        40
+      ]
+    },
+    {
+      "value": "key:29",
+      "label": "键盘 · Esc",
+      "bytes": [
+        0,
+        0,
+        0,
+        41
+      ]
+    },
+    {
+      "value": "key:2b",
+      "label": "键盘 · Tab",
+      "bytes": [
+        0,
+        0,
+        0,
+        43
+      ]
+    },
+    {
+      "value": "key:2c",
+      "label": "键盘 · Space 空格",
+      "bytes": [
+        0,
+        0,
+        0,
+        44
+      ]
+    },
+    {
+      "value": "key:2a",
+      "label": "键盘 · Backspace 退格",
+      "bytes": [
+        0,
+        0,
+        0,
+        42
+      ]
+    },
+    {
+      "value": "key:4c",
+      "label": "键盘 · Delete",
+      "bytes": [
+        0,
+        0,
+        0,
+        76
+      ]
+    },
+    {
+      "value": "key:49",
+      "label": "键盘 · Insert",
+      "bytes": [
+        0,
+        0,
+        0,
+        73
+      ]
+    },
+    {
+      "value": "key:4a",
+      "label": "键盘 · Home",
+      "bytes": [
+        0,
+        0,
+        0,
+        74
+      ]
+    },
+    {
+      "value": "key:4d",
+      "label": "键盘 · End",
+      "bytes": [
+        0,
+        0,
+        0,
+        77
+      ]
+    },
+    {
+      "value": "key:4b",
+      "label": "键盘 · Page Up",
+      "bytes": [
+        0,
+        0,
+        0,
+        75
+      ]
+    },
+    {
+      "value": "key:4e",
+      "label": "键盘 · Page Down",
+      "bytes": [
+        0,
+        0,
+        0,
+        78
+      ]
+    },
+    {
+      "value": "key:50",
+      "label": "键盘 · 方向键 ←",
+      "bytes": [
+        0,
+        0,
+        0,
+        80
+      ]
+    },
+    {
+      "value": "key:52",
+      "label": "键盘 · 方向键 ↑",
+      "bytes": [
+        0,
+        0,
+        0,
+        82
+      ]
+    },
+    {
+      "value": "key:51",
+      "label": "键盘 · 方向键 ↓",
+      "bytes": [
+        0,
+        0,
+        0,
+        81
+      ]
+    },
+    {
+      "value": "key:4f",
+      "label": "键盘 · 方向键 →",
+      "bytes": [
+        0,
+        0,
+        0,
+        79
+      ]
+    },
+    {
+      "value": "key:39",
+      "label": "键盘 · Caps Lock",
+      "bytes": [
+        0,
+        0,
+        0,
+        57
+      ]
+    },
+    {
+      "value": "key:46",
+      "label": "键盘 · Print Screen",
+      "bytes": [
+        0,
+        0,
+        0,
+        70
+      ]
+    },
+    {
+      "value": "key:47",
+      "label": "键盘 · Scroll Lock",
+      "bytes": [
+        0,
+        0,
+        0,
+        71
+      ]
+    },
+    {
+      "value": "key:48",
+      "label": "键盘 · Pause",
+      "bytes": [
+        0,
+        0,
+        0,
+        72
+      ]
+    },
+    {
+      "value": "key:04",
+      "label": "键盘 · A",
+      "bytes": [
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    {
+      "value": "key:05",
+      "label": "键盘 · B",
+      "bytes": [
+        0,
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "value": "key:06",
+      "label": "键盘 · C",
+      "bytes": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "value": "key:07",
+      "label": "键盘 · D",
+      "bytes": [
+        0,
+        0,
+        0,
+        7
+      ]
+    },
+    {
+      "value": "key:08",
+      "label": "键盘 · E",
+      "bytes": [
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "value": "key:09",
+      "label": "键盘 · F",
+      "bytes": [
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "value": "key:0a",
+      "label": "键盘 · G",
+      "bytes": [
+        0,
+        0,
+        0,
+        10
+      ]
+    },
+    {
+      "value": "key:0b",
+      "label": "键盘 · H",
+      "bytes": [
+        0,
+        0,
+        0,
+        11
+      ]
+    },
+    {
+      "value": "key:0c",
+      "label": "键盘 · I",
+      "bytes": [
+        0,
+        0,
+        0,
+        12
+      ]
+    },
+    {
+      "value": "key:0d",
+      "label": "键盘 · J",
+      "bytes": [
+        0,
+        0,
+        0,
+        13
+      ]
+    },
+    {
+      "value": "key:0e",
+      "label": "键盘 · K",
+      "bytes": [
+        0,
+        0,
+        0,
+        14
+      ]
+    },
+    {
+      "value": "key:0f",
+      "label": "键盘 · L",
+      "bytes": [
+        0,
+        0,
+        0,
+        15
+      ]
+    },
+    {
+      "value": "key:10",
+      "label": "键盘 · M",
+      "bytes": [
+        0,
+        0,
+        0,
+        16
+      ]
+    },
+    {
+      "value": "key:11",
+      "label": "键盘 · N",
+      "bytes": [
+        0,
+        0,
+        0,
+        17
+      ]
+    },
+    {
+      "value": "key:12",
+      "label": "键盘 · O",
+      "bytes": [
+        0,
+        0,
+        0,
+        18
+      ]
+    },
+    {
+      "value": "key:13",
+      "label": "键盘 · P",
+      "bytes": [
+        0,
+        0,
+        0,
+        19
+      ]
+    },
+    {
+      "value": "key:14",
+      "label": "键盘 · Q",
+      "bytes": [
+        0,
+        0,
+        0,
+        20
+      ]
+    },
+    {
+      "value": "key:15",
+      "label": "键盘 · R",
+      "bytes": [
+        0,
+        0,
+        0,
+        21
+      ]
+    },
+    {
+      "value": "key:16",
+      "label": "键盘 · S",
+      "bytes": [
+        0,
+        0,
+        0,
+        22
+      ]
+    },
+    {
+      "value": "key:17",
+      "label": "键盘 · T",
+      "bytes": [
+        0,
+        0,
+        0,
+        23
+      ]
+    },
+    {
+      "value": "key:18",
+      "label": "键盘 · U",
+      "bytes": [
+        0,
+        0,
+        0,
+        24
+      ]
+    },
+    {
+      "value": "key:19",
+      "label": "键盘 · V",
+      "bytes": [
+        0,
+        0,
+        0,
+        25
+      ]
+    },
+    {
+      "value": "key:1a",
+      "label": "键盘 · W",
+      "bytes": [
+        0,
+        0,
+        0,
+        26
+      ]
+    },
+    {
+      "value": "key:1b",
+      "label": "键盘 · X",
+      "bytes": [
+        0,
+        0,
+        0,
+        27
+      ]
+    },
+    {
+      "value": "key:1c",
+      "label": "键盘 · Y",
+      "bytes": [
+        0,
+        0,
+        0,
+        28
+      ]
+    },
+    {
+      "value": "key:1d",
+      "label": "键盘 · Z",
+      "bytes": [
+        0,
+        0,
+        0,
+        29
+      ]
+    },
+    {
+      "value": "key:1e",
+      "label": "键盘 · 1",
+      "bytes": [
+        0,
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "value": "key:1f",
+      "label": "键盘 · 2",
+      "bytes": [
+        0,
+        0,
+        0,
+        31
+      ]
+    },
+    {
+      "value": "key:20",
+      "label": "键盘 · 3",
+      "bytes": [
+        0,
+        0,
+        0,
+        32
+      ]
+    },
+    {
+      "value": "key:21",
+      "label": "键盘 · 4",
+      "bytes": [
+        0,
+        0,
+        0,
+        33
+      ]
+    },
+    {
+      "value": "key:22",
+      "label": "键盘 · 5",
+      "bytes": [
+        0,
+        0,
+        0,
+        34
+      ]
+    },
+    {
+      "value": "key:23",
+      "label": "键盘 · 6",
+      "bytes": [
+        0,
+        0,
+        0,
+        35
+      ]
+    },
+    {
+      "value": "key:24",
+      "label": "键盘 · 7",
+      "bytes": [
+        0,
+        0,
+        0,
+        36
+      ]
+    },
+    {
+      "value": "key:25",
+      "label": "键盘 · 8",
+      "bytes": [
+        0,
+        0,
+        0,
+        37
+      ]
+    },
+    {
+      "value": "key:26",
+      "label": "键盘 · 9",
+      "bytes": [
+        0,
+        0,
+        0,
+        38
+      ]
+    },
+    {
+      "value": "key:27",
+      "label": "键盘 · 0",
+      "bytes": [
+        0,
+        0,
+        0,
+        39
+      ]
+    },
+    {
+      "value": "key:3a",
+      "label": "键盘 · F1",
+      "bytes": [
+        0,
+        0,
+        0,
+        58
+      ]
+    },
+    {
+      "value": "key:3b",
+      "label": "键盘 · F2",
+      "bytes": [
+        0,
+        0,
+        0,
+        59
+      ]
+    },
+    {
+      "value": "key:3c",
+      "label": "键盘 · F3",
+      "bytes": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "value": "key:3d",
+      "label": "键盘 · F4",
+      "bytes": [
+        0,
+        0,
+        0,
+        61
+      ]
+    },
+    {
+      "value": "key:3e",
+      "label": "键盘 · F5",
+      "bytes": [
+        0,
+        0,
+        0,
+        62
+      ]
+    },
+    {
+      "value": "key:3f",
+      "label": "键盘 · F6",
+      "bytes": [
+        0,
+        0,
+        0,
+        63
+      ]
+    },
+    {
+      "value": "key:40",
+      "label": "键盘 · F7",
+      "bytes": [
+        0,
+        0,
+        0,
+        64
+      ]
+    },
+    {
+      "value": "key:41",
+      "label": "键盘 · F8",
+      "bytes": [
+        0,
+        0,
+        0,
+        65
+      ]
+    },
+    {
+      "value": "key:42",
+      "label": "键盘 · F9",
+      "bytes": [
+        0,
+        0,
+        0,
+        66
+      ]
+    },
+    {
+      "value": "key:43",
+      "label": "键盘 · F10",
+      "bytes": [
+        0,
+        0,
+        0,
+        67
+      ]
+    },
+    {
+      "value": "key:44",
+      "label": "键盘 · F11",
+      "bytes": [
+        0,
+        0,
+        0,
+        68
+      ]
+    },
+    {
+      "value": "key:45",
+      "label": "键盘 · F12",
+      "bytes": [
+        0,
+        0,
+        0,
+        69
+      ]
+    },
+    {
+      "value": "key:2d",
+      "label": "键盘 · - _",
+      "bytes": [
+        0,
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "value": "key:2e",
+      "label": "键盘 · = +",
+      "bytes": [
+        0,
+        0,
+        0,
+        46
+      ]
+    },
+    {
+      "value": "key:2f",
+      "label": "键盘 · [ {",
+      "bytes": [
+        0,
+        0,
+        0,
+        47
+      ]
+    },
+    {
+      "value": "key:30",
+      "label": "键盘 · ] }",
+      "bytes": [
+        0,
+        0,
+        0,
+        48
+      ]
+    },
+    {
+      "value": "key:31",
+      "label": "键盘 · \\ |",
+      "bytes": [
+        0,
+        0,
+        0,
+        49
+      ]
+    },
+    {
+      "value": "key:33",
+      "label": "键盘 · ; :",
+      "bytes": [
+        0,
+        0,
+        0,
+        51
+      ]
+    },
+    {
+      "value": "key:34",
+      "label": "键盘 · ' \"",
+      "bytes": [
+        0,
+        0,
+        0,
+        52
+      ]
+    },
+    {
+      "value": "key:35",
+      "label": "键盘 · ` ~",
+      "bytes": [
+        0,
+        0,
+        0,
+        53
+      ]
+    },
+    {
+      "value": "key:36",
+      "label": "键盘 · , <",
+      "bytes": [
+        0,
+        0,
+        0,
+        54
+      ]
+    },
+    {
+      "value": "key:37",
+      "label": "键盘 · . >",
+      "bytes": [
+        0,
+        0,
+        0,
+        55
+      ]
+    },
+    {
+      "value": "key:38",
+      "label": "键盘 · / ?",
+      "bytes": [
+        0,
+        0,
+        0,
+        56
+      ]
+    },
+    {
+      "value": "key:59",
+      "label": "小键盘 · 1",
+      "bytes": [
+        0,
+        0,
+        0,
+        89
+      ]
+    },
+    {
+      "value": "key:5a",
+      "label": "小键盘 · 2",
+      "bytes": [
+        0,
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "value": "key:5b",
+      "label": "小键盘 · 3",
+      "bytes": [
+        0,
+        0,
+        0,
+        91
+      ]
+    },
+    {
+      "value": "key:5c",
+      "label": "小键盘 · 4",
+      "bytes": [
+        0,
+        0,
+        0,
+        92
+      ]
+    },
+    {
+      "value": "key:5d",
+      "label": "小键盘 · 5",
+      "bytes": [
+        0,
+        0,
+        0,
+        93
+      ]
+    },
+    {
+      "value": "key:5e",
+      "label": "小键盘 · 6",
+      "bytes": [
+        0,
+        0,
+        0,
+        94
+      ]
+    },
+    {
+      "value": "key:5f",
+      "label": "小键盘 · 7",
+      "bytes": [
+        0,
+        0,
+        0,
+        95
+      ]
+    },
+    {
+      "value": "key:60",
+      "label": "小键盘 · 8",
+      "bytes": [
+        0,
+        0,
+        0,
+        96
+      ]
+    },
+    {
+      "value": "key:61",
+      "label": "小键盘 · 9",
+      "bytes": [
+        0,
+        0,
+        0,
+        97
+      ]
+    },
+    {
+      "value": "key:62",
+      "label": "小键盘 · 0",
+      "bytes": [
+        0,
+        0,
+        0,
+        98
+      ]
+    },
+    {
+      "value": "key:54",
+      "label": "小键盘 · /",
+      "bytes": [
+        0,
+        0,
+        0,
+        84
+      ]
+    },
+    {
+      "value": "key:55",
+      "label": "小键盘 · *",
+      "bytes": [
+        0,
+        0,
+        0,
+        85
+      ]
+    },
+    {
+      "value": "key:56",
+      "label": "小键盘 · -",
+      "bytes": [
+        0,
+        0,
+        0,
+        86
+      ]
+    },
+    {
+      "value": "key:57",
+      "label": "小键盘 · +",
+      "bytes": [
+        0,
+        0,
+        0,
+        87
+      ]
+    },
+    {
+      "value": "key:58",
+      "label": "小键盘 · Enter",
+      "bytes": [
+        0,
+        0,
+        0,
+        88
+      ]
+    },
+    {
+      "value": "key:63",
+      "label": "小键盘 · .",
+      "bytes": [
+        0,
+        0,
+        0,
+        99
+      ]
+    },
+    {
+      "value": "media:00cd",
+      "label": "多媒体 · 播放 / 暂停",
+      "bytes": [
+        2,
+        0,
+        0,
+        205
+      ]
+    },
+    {
+      "value": "media:00b5",
+      "label": "多媒体 · 下一曲",
+      "bytes": [
+        2,
+        0,
+        0,
+        181
+      ]
+    },
+    {
+      "value": "media:00b6",
+      "label": "多媒体 · 上一曲",
+      "bytes": [
+        2,
+        0,
+        0,
+        182
+      ]
+    },
+    {
+      "value": "media:00b7",
+      "label": "多媒体 · 停止",
+      "bytes": [
+        2,
+        0,
+        0,
+        183
+      ]
+    },
+    {
+      "value": "media:00e2",
+      "label": "多媒体 · 静音",
+      "bytes": [
+        2,
+        0,
+        0,
+        226
+      ]
+    },
+    {
+      "value": "media:00e9",
+      "label": "多媒体 · 音量 +",
+      "bytes": [
+        2,
+        0,
+        0,
+        233
+      ]
+    },
+    {
+      "value": "media:00ea",
+      "label": "多媒体 · 音量 -",
+      "bytes": [
+        2,
+        0,
+        0,
+        234
+      ]
+    },
+    {
+      "value": "media:006f",
+      "label": "多媒体 · 亮度 +",
+      "bytes": [
+        2,
+        0,
+        0,
+        111
+      ]
+    },
+    {
+      "value": "media:0070",
+      "label": "多媒体 · 亮度 -",
+      "bytes": [
+        2,
+        0,
+        0,
+        112
+      ]
+    },
+    {
+      "value": "media:0223",
+      "label": "多媒体 · 浏览器主页",
+      "bytes": [
+        2,
+        0,
+        2,
+        35
+      ]
+    },
+    {
+      "value": "media:018a",
+      "label": "多媒体 · 邮件",
+      "bytes": [
+        2,
+        0,
+        1,
+        138
+      ]
+    },
+    {
+      "value": "media:0192",
+      "label": "多媒体 · 计算器",
+      "bytes": [
+        2,
+        0,
+        1,
+        146
+      ]
+    },
+    {
+      "value": "media:0221",
+      "label": "多媒体 · 搜索",
+      "bytes": [
+        2,
+        0,
+        2,
+        33
+      ]
+    },
+    {
+      "value": "media:0194",
+      "label": "多媒体 · 我的电脑",
+      "bytes": [
+        2,
+        0,
+        1,
+        148
+      ]
+    },
+    {
+      "value": "media:0224",
+      "label": "多媒体 · 浏览器后退",
+      "bytes": [
+        2,
+        0,
+        2,
+        36
+      ]
+    },
+    {
+      "value": "media:0225",
+      "label": "多媒体 · 浏览器前进",
+      "bytes": [
+        2,
+        0,
+        2,
+        37
+      ]
+    }
+  ]
+}
